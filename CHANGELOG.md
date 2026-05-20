@@ -13,3 +13,5 @@ Initial public extraction.
   orchestrator-in-session-fix pattern, the dedicated Linear agent OAuth
   pattern, and runtime gotchas discovered post-merge.
 - Top-level docs: `README.md`, `ARCHITECTURE.md`, `LIMITATIONS.md`.
+- `diagrams/`: three Mermaid diagrams (architecture, workflow,
+  auto-merge gate) that render inline on GitHub.

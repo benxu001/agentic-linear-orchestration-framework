@@ -186,5 +186,12 @@ two outcomes:
 
 ## Diagrams
 
-(SVGs in `diagrams/` may ship in a later release. Until then, this file is
-the authoritative architecture summary.)
+Three Mermaid diagrams in `diagrams/` (render inline on GitHub):
+
+- [`diagrams/architecture.md`](diagrams/architecture.md) - the three
+  knowledge layers (canon / memory / decisions) and how they load.
+- [`diagrams/workflow.md`](diagrams/workflow.md) - the
+  orchestrator -> implementer -> reviewer -> merge sequence with the
+  classifier-block + in-session-fix branches.
+- [`diagrams/auto-merge-gate.md`](diagrams/auto-merge-gate.md) - the
+  decision flow that section 3 of `policy.md` encodes.

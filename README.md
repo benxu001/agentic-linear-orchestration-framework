@@ -104,7 +104,7 @@ The `framework/` directory is a drop-in template. To use it in a new project:
 |   +-- 02-orchestrator-in-session-fix/
 |   +-- 03-linear-agent-oauth/
 |   +-- 04-stack-gotchas/
-+-- diagrams/                   (placeholder for future SVGs)
++-- diagrams/                   Mermaid architecture + workflow + gate diagrams
 ```
 
 ## License
