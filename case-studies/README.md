@@ -2,8 +2,7 @@
 
 These case studies are anonymized extracts from
 [DropLog](https://github.com/benxu001/droplog) - a personal EDM-set-logging
-app built with Claude Code as a daily collaborator between 2026-05-18 and
-2026-05-20. DropLog is the framework's test bed: every hard rule in
+app built with Claude Code as a daily collaborator. DropLog is the framework's test bed: every hard rule in
 `framework/` exists because something went wrong in DropLog first, every
 auto-merge condition has been pulled in real merges there, and the
 model-escalation log was originally a real log of real runs.
